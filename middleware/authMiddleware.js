@@ -29,10 +29,14 @@ const protect = async (req, res, next) => {
     req.user = {
       id: user.id,
       username: user.username,
+      role: user.role,
     };
 
     next();
+
   } catch (error) {
+    console.error("Authentication error:", error);
+
     return res.status(401).json({
       message: "Invalid or expired token.",
     });

@@ -24,5 +24,13 @@
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anup-theeng/Inventory-Management-System.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Anup-theeng/Inventory-Management-System/issues"
+  },
+  "homepage": "https://github.com/Anup-theeng/Inventory-Management-System#readme"
 }
