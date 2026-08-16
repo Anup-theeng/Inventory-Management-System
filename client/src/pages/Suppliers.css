@@ -1,0 +1,910 @@
+/* =========================================
+   SUPPLIERS PAGE
+========================================= */
+
+.suppliers-page {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 40px 50px;
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.suppliers-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.suppliers-header h1 {
+  margin: 0 0 6px;
+
+  font-size: 32px;
+  font-weight: 700;
+
+  letter-spacing: -0.5px;
+}
+
+.suppliers-header p {
+  margin: 0;
+
+  color: #6b7280;
+
+  font-size: 15px;
+}
+
+.add-supplier-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  border: none;
+  border-radius: 9px;
+
+  background: #202033;
+  color: white;
+
+  padding: 12px 18px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.add-supplier-button span {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.add-supplier-button:hover {
+  background: #151523;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 6px 18px rgba(32, 32, 51, 0.2);
+}
+
+
+/* =========================================
+   ERROR
+========================================= */
+
+.suppliers-error {
+  margin-bottom: 20px;
+
+  padding: 12px 16px;
+
+  border-radius: 8px;
+
+  background: #fff0f0;
+
+  color: #c62828;
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   STATISTICS
+========================================= */
+
+.supplier-stats {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 18px;
+
+  margin-bottom: 24px;
+}
+
+.supplier-stat-card {
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+
+  background: white;
+
+  border: 1px solid #e8e8ee;
+
+  border-radius: 12px;
+
+  padding: 20px;
+
+  box-shadow:
+    0 3px 12px rgba(0, 0, 0, 0.04);
+}
+
+.supplier-stat-icon {
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+
+  background: #f2f1f8;
+
+  font-size: 20px;
+}
+
+.supplier-stat-card span {
+  display: block;
+
+  color: #777;
+
+  font-size: 13px;
+
+  margin-bottom: 4px;
+}
+
+.supplier-stat-card strong {
+  display: block;
+
+  font-size: 22px;
+
+  color: #202033;
+}
+
+
+/* =========================================
+   SUPPLIER CARD
+========================================= */
+
+.suppliers-card {
+  background: white;
+
+  border: 1px solid #e8e8ee;
+
+  border-radius: 14px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 4px 18px rgba(0, 0, 0, 0.04);
+}
+
+.suppliers-card-header {
+  padding: 22px 24px;
+
+  border-bottom:
+    1px solid #eeeeF2;
+}
+
+.suppliers-card-header h2 {
+  margin: 0 0 5px;
+
+  font-size: 18px;
+}
+
+.suppliers-card-header p {
+  margin: 0;
+
+  color: #888;
+
+  font-size: 13px;
+}
+
+
+/* =========================================
+   TABLE
+========================================= */
+
+.suppliers-table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+}
+
+.suppliers-table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  min-width: 800px;
+}
+
+.suppliers-table thead {
+  background: #fafafd;
+}
+
+.suppliers-table th {
+  padding: 14px 22px;
+
+  text-align: left;
+
+  color: #858590;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.6px;
+
+  border-bottom:
+    1px solid #eeeeF2;
+}
+
+.suppliers-table td {
+  padding: 18px 22px;
+
+  border-bottom:
+    1px solid #eeeeF2;
+
+  vertical-align: middle;
+
+  font-size: 14px;
+
+  color: #34343f;
+}
+
+.suppliers-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.suppliers-table tbody tr {
+  transition: 0.15s ease;
+}
+
+.suppliers-table tbody tr:hover {
+  background: #fafafd;
+}
+
+
+/* =========================================
+   SUPPLIER NAME
+========================================= */
+
+.supplier-name {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+}
+
+.supplier-avatar {
+  width: 38px;
+  height: 38px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+
+  background: #ecebf5;
+
+  color: #29283d;
+
+  font-size: 14px;
+
+  font-weight: 700;
+}
+
+.supplier-name strong {
+  display: block;
+
+  margin-bottom: 3px;
+
+  color: #252532;
+
+  font-size: 14px;
+}
+
+.supplier-name small {
+  color: #999;
+
+  font-size: 11px;
+}
+
+.supplier-email {
+  color: #555563;
+}
+
+.supplier-phone {
+  color: #555563;
+}
+
+.supplier-address {
+  color: #777;
+}
+
+
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+
+.supplier-action-buttons {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+}
+
+.supplier-edit-button,
+.supplier-delete-button {
+  border: none;
+
+  padding: 7px 11px;
+
+  border-radius: 6px;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.15s ease;
+}
+
+.supplier-edit-button {
+  background: #f0eff5;
+
+  color: #343346;
+}
+
+.supplier-edit-button:hover {
+  background: #e3e2eb;
+}
+
+.supplier-delete-button {
+  background: #fff0f0;
+
+  color: #d33;
+}
+
+.supplier-delete-button:hover {
+  background: #ffe0e0;
+}
+
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.empty-suppliers {
+  height: 280px;
+
+  text-align: center;
+}
+
+.empty-suppliers > div {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-direction: column;
+}
+
+.empty-supplier-icon {
+  font-size: 38px;
+
+  margin-bottom: 8px;
+}
+
+.empty-suppliers h3 {
+  margin: 0 0 5px;
+}
+
+.empty-suppliers p {
+  margin: 0;
+
+  color: #888;
+}
+
+
+/* =========================================
+   MODAL OVERLAY
+========================================= */
+
+.supplier-modal-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  width: 100vw;
+  height: 100vh;
+
+  background:
+    rgba(15, 15, 25, 0.68);
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  box-sizing: border-box;
+
+  z-index: 9999;
+
+  backdrop-filter: blur(5px);
+
+  animation:
+    supplierModalFade 0.18s ease;
+}
+
+@keyframes supplierModalFade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+
+/* =========================================
+   MODAL
+========================================= */
+
+.supplier-modal {
+  width: 100%;
+
+  max-width: 560px;
+
+  max-height:
+    calc(100vh - 40px);
+
+  overflow-y: auto;
+
+  background: white;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 25px 70px
+      rgba(0, 0, 0, 0.25),
+    0 5px 20px
+      rgba(0, 0, 0, 0.1);
+
+  animation:
+    supplierModalSlide 0.2s ease;
+}
+
+@keyframes supplierModalSlide {
+  from {
+    opacity: 0;
+
+    transform:
+      translateY(15px)
+      scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+
+    transform:
+      translateY(0)
+      scale(1);
+  }
+}
+
+
+/* =========================================
+   MODAL HEADER
+========================================= */
+
+.supplier-modal-top {
+  display: flex;
+
+  align-items: flex-start;
+
+  justify-content:
+    space-between;
+
+  padding:
+    24px 26px 20px;
+
+  border-bottom:
+    1px solid #eeeeF2;
+}
+
+.supplier-modal-top h2 {
+  margin: 0 0 5px;
+
+  color: #242432;
+
+  font-size: 21px;
+
+  font-weight: 700;
+}
+
+.supplier-modal-top p {
+  margin: 0;
+
+  color: #8a8a94;
+
+  font-size: 13px;
+}
+
+.supplier-modal-close {
+  width: 34px;
+  height: 34px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #f4f4f7;
+
+  color: #666;
+
+  font-size: 23px;
+
+  cursor: pointer;
+
+  transition: 0.15s ease;
+}
+
+.supplier-modal-close:hover {
+  background: #e9e9ee;
+
+  color: #222;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.supplier-form {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 18px;
+
+  padding:
+    24px 26px 26px;
+}
+
+.supplier-form-field {
+  min-width: 0;
+}
+
+.supplier-form-field.full {
+  grid-column:
+    1 / -1;
+}
+
+.supplier-form-field label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #3b3b47;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+.supplier-form-field label span {
+  margin-left: 3px;
+
+  color: #e04444;
+}
+
+.supplier-form-field input,
+.supplier-form-field textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  border: 1px solid #dcdce4;
+
+  border-radius: 8px;
+
+  background: white;
+
+  padding: 11px 12px;
+
+  color: #282833;
+
+  font-family: inherit;
+
+  font-size: 14px;
+
+  outline: none;
+
+  transition: 0.15s ease;
+}
+
+.supplier-form-field input {
+  height: 43px;
+}
+
+.supplier-form-field textarea {
+  min-height: 90px;
+
+  resize: vertical;
+}
+
+.supplier-form-field input::placeholder,
+.supplier-form-field textarea::placeholder {
+  color: #aaaab3;
+}
+
+.supplier-form-field input:focus,
+.supplier-form-field textarea:focus {
+  border-color: #5a5875;
+
+  box-shadow:
+    0 0 0 3px
+      rgba(90, 88, 117, 0.1);
+}
+
+
+/* =========================================
+   MODAL ACTIONS
+========================================= */
+
+.supplier-modal-actions {
+  grid-column:
+    1 / -1;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  padding-top: 5px;
+
+  border-top:
+    1px solid #eeeeF2;
+}
+
+.supplier-modal-cancel,
+.supplier-modal-submit {
+  height: 42px;
+
+  padding: 0 18px;
+
+  border-radius: 8px;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.supplier-modal-cancel {
+  border:
+    1px solid #dedee5;
+
+  background: white;
+
+  color: #555560;
+}
+
+.supplier-modal-cancel:hover {
+  background: #f6f6f8;
+}
+
+.supplier-modal-submit {
+  border: none;
+
+  background: #202033;
+
+  color: white;
+}
+
+.supplier-modal-submit:hover {
+  background: #151523;
+
+  box-shadow:
+    0 5px 15px
+      rgba(32, 32, 51, 0.2);
+}
+
+
+/* =========================================
+   DELETE MODAL
+========================================= */
+
+.supplier-delete-modal {
+  width: 100%;
+
+  max-width: 420px;
+
+  background: white;
+
+  border-radius: 16px;
+
+  padding: 30px;
+
+  box-sizing: border-box;
+
+  text-align: center;
+
+  box-shadow:
+    0 25px 70px
+      rgba(0, 0, 0, 0.25);
+
+  animation:
+    supplierModalSlide 0.2s ease;
+}
+
+.supplier-delete-icon {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  margin:
+    0 auto 18px;
+
+  border-radius: 50%;
+
+  background: #fff0f0;
+
+  font-size: 25px;
+}
+
+.supplier-delete-modal h2 {
+  margin:
+    0 0 8px;
+
+  color: #252532;
+
+  font-size: 21px;
+}
+
+.supplier-delete-modal p {
+  margin:
+    0 auto 8px;
+
+  color: #666;
+
+  font-size: 14px;
+
+  line-height: 1.6;
+}
+
+.supplier-delete-warning {
+  display: block;
+
+  margin-bottom: 24px;
+
+  color: #d33;
+
+  font-size: 12px;
+}
+
+.supplier-delete-actions {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 10px;
+}
+
+.supplier-confirm-delete {
+  height: 42px;
+
+  padding: 0 18px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #d33;
+
+  color: white;
+
+  font-size: 13px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.supplier-confirm-delete:hover {
+  background: #b92727;
+}
+
+
+/* =========================================
+   LOADING
+========================================= */
+
+.suppliers-loading {
+  min-height: 400px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: #777;
+
+  font-size: 15px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 800px) {
+
+  .suppliers-page {
+    padding:
+      24px 20px 40px;
+  }
+
+  .supplier-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .suppliers-header {
+    align-items: flex-start;
+
+    gap: 20px;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .suppliers-header {
+    flex-direction: column;
+  }
+
+  .add-supplier-button {
+    width: 100%;
+
+    justify-content: center;
+  }
+
+  .supplier-form {
+    grid-template-columns: 1fr;
+  }
+
+  .supplier-form-field.full {
+    grid-column: auto;
+  }
+
+}
