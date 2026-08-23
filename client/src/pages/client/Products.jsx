@@ -86,7 +86,10 @@ function ClientProducts() {
   // ========================================
 
   useEffect(() => {
-    fetchProducts();
+    async function load() {
+      await fetchProducts();
+    }
+    load();
   }, []);
 
 

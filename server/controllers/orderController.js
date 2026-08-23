@@ -42,6 +42,10 @@ const createOrder = async (req, res) => {
     // Calculate total price
     const totalPrice = product.price * quantity;
 
+    // Deduct stock
+    product.quantity -= quantity;
+    await product.save();
+
     // Create order
     const order = await Order.create({
       userId: req.user.id,

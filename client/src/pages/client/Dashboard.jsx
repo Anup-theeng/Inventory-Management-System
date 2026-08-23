@@ -88,7 +88,10 @@ function ClientDashboard() {
 
 
   useEffect(() => {
-    loadDashboard();
+    async function load() {
+      await loadDashboard();
+    }
+    load();
   }, []);
 
 

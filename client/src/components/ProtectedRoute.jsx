@@ -13,7 +13,7 @@ function ProtectedRoute({ allowedRole }) {
 
   try {
     user = JSON.parse(userData);
-  } catch (error) {
+  } catch {
     localStorage.removeItem("token");
     localStorage.removeItem("user");
 

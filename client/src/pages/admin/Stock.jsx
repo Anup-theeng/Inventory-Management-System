@@ -97,7 +97,11 @@ function Stock() {
   };
 
   useEffect(() => {
-    fetchData();
+    async function load() {
+      await fetchData();
+    }
+    load();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   // =========================================

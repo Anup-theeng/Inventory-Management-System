@@ -52,7 +52,7 @@ const login = async (req, res) => {
 
 
     // Generate JWT
-    const token = generateToken(user.id);
+    const token = generateToken(user.id, user.role);
 
 
     // Successful login

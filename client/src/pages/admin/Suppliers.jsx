@@ -52,7 +52,10 @@ function Suppliers() {
   };
 
   useEffect(() => {
-    fetchSuppliers();
+    async function load() {
+      await fetchSuppliers();
+    }
+    load();
   }, []);
 
   // =========================

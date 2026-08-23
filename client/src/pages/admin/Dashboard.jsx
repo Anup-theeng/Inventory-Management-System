@@ -50,7 +50,10 @@ function Dashboard() {
   };
 
   useEffect(() => {
-    fetchDashboardData();
+    async function load() {
+      await fetchDashboardData();
+    }
+    load();
   }, []);
 
   // =========================================
